@@ -2,7 +2,7 @@ Welcome to XTREMESchedulingServices!
 
 Iteration 3 can be found here, with all videos in folders: https://github.com/Starforce6000/XTREMESchedulingServices/tree/main/Iteration3
 
-For Iteration 3, program did not move locations, and can be found at the location: https://github.com/Starforce6000/XTREMESchedulingServices/tree/main/Iteration2/UIDemo/Iteration2
+For Iteration 3, program can be found at this location: https://github.com/Starforce6000/XTREMESchedulingServices/tree/main/Iteration3/Program
 
 This includes javaDoc which is found at https://github.com/Starforce6000/XTREMESchedulingServices/tree/main/Iteration2/UIDemo/Iteration2/src/main/javaDocs
 
